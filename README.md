@@ -1,7 +1,11 @@
+
+
 competitive-scala
 ===
 
 My personal repertoire of datastructures and utilities written in pure Scala.
+
+The test suite can be run with `sbt test`.
 
 * All implementations are pure, with the exception of randomized algorithms which rely on an impure random number generator oracle.
 * All implementations are asymptotically optimal up to a `log^k(n)` factor. Most of the time the chosen algorithm is indeed optimal, however the operations on the underlying immutable datastructures may require additional time (compared to their impure counterpart), thus the log factor.
